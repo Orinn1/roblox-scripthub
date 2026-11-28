@@ -240,9 +240,8 @@ function injectMultiTagIfConfigured(zone) {
   window.__bsMultiTagLoaded = true;
   const s = document.createElement('script');
   s.async = true;
-  s.src = 'https://quge5.com/88/tag.min.js';
-  s.setAttribute('data-zone', cleanZone);
-  s.setAttribute('data-cfasync', 'false');
+  s.src = 'https://al5sm.com/tag.min.js';
+  s.dataset.zone = cleanZone;
   document.head.appendChild(s);
 }
 
