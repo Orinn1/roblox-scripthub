@@ -266,8 +266,8 @@ async function getUnlockConfigWorker(env) {
         discordRememberDays: Number(flow.discordRememberDays) || 30,
         entryTasks: {
             enabled: entryCfg.enabled !== false,
-            youtubeChannelUrl: String(ytTasks.youtubeChannelUrl || (cfg.socialLinks && cfg.socialLinks.youtube) || 'https://www.youtube.com/@Blacklistxyx'),
-            youtubeChannelName: String(ytTasks.youtubeChannelName || 'ช่อง Blacklistxyx'),
+            youtubeChannelUrl: String(ytTasks.youtubeChannelUrl || (cfg.socialLinks && cfg.socialLinks.youtube) || 'https://www.youtube.com/@itzkroz'),
+            youtubeChannelName: String(ytTasks.youtubeChannelName || 'ช่อง itzkroz'),
             latestVideoUrl: String(ytTasks.latestVideoUrl || ''),
             waitSeconds: Number(entryCfg.waitSeconds) || 5,
             rememberHours: Number(entryCfg.rememberHours) || 24
@@ -1782,6 +1782,7 @@ export default {
             const KNOWN_CHANNELS = {
                 'ghostsensix': 'UC8laKzbaWUNJMJ6XN_pxiBg',
                 'ghostsensi': 'UC8laKzbaWUNJMJ6XN_pxiBg',
+                'itzkroz': 'UCOAGxYeICyBbSjxJkul3HXA',
                 'blacklistxyx': 'UCOAGxYeICyBbSjxJkul3HXA',
                 'blacklist': 'UCOAGxYeICyBbSjxJkul3HXA'
             };
@@ -1869,6 +1870,7 @@ export default {
             const FALLBACK_VIDEOS = {
                 'ghostsensix': 'HVPqCzVCnQk',
                 'ghostsensi': 'HVPqCzVCnQk',
+                'itzkroz': 'cJt6VCNpvTY',
                 'blacklistxyx': 'ClBmbJDIWzA',
                 'blacklist': 'ClBmbJDIWzA'
             };

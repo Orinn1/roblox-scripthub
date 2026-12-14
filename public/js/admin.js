@@ -1659,7 +1659,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
         let ytUrl = SITE_CONFIG.unlockTasks.youtubeChannelUrl || "";
         if (!ytUrl || ytUrl.includes("YOUR_CHANNEL")) {
-            ytUrl = "https://www.youtube.com/@Blacklistxyx?sub_confirmation=1";
+            ytUrl = "https://www.youtube.com/@itzkroz?sub_confirmation=1";
             SITE_CONFIG.unlockTasks.youtubeChannelUrl = ytUrl;
         }
 
@@ -1717,7 +1717,7 @@ document.addEventListener("DOMContentLoaded", () => {
         if (ufDiscordDays) ufDiscordDays.value = discordDaysVal;
         if (ufMultiTagZone) ufMultiTagZone.value = flow.monetagMultiTagZone || "";
         if (ufEntryYtEnabled) ufEntryYtEnabled.checked = entryCfg.enabled !== false;
-        if (ufEntryYtChannel) ufEntryYtChannel.value = (SITE_CONFIG.unlockTasks && SITE_CONFIG.unlockTasks.youtubeChannelUrl) || "https://www.youtube.com/@Blacklistxyx";
+        if (ufEntryYtChannel) ufEntryYtChannel.value = (SITE_CONFIG.unlockTasks && SITE_CONFIG.unlockTasks.youtubeChannelUrl) || "https://www.youtube.com/@itzkroz";
         if (ufEntryYtVideo) ufEntryYtVideo.value = (SITE_CONFIG.unlockTasks && SITE_CONFIG.unlockTasks.latestVideoUrl) || "";
 
         const statAdminUnlock = document.getElementById("statAdminUnlock");
@@ -1745,7 +1745,7 @@ document.addEventListener("DOMContentLoaded", () => {
             const discordRememberDays = Math.max(1, Math.min(365, Number(document.getElementById("ufDiscordDays")?.value) || 30));
             const monetagMultiTagZone = (document.getElementById("ufMultiTagZone")?.value || "").trim();
             const entryYtEnabled = Boolean(document.getElementById("ufEntryYtEnabled")?.checked);
-            const entryYtChannel = (document.getElementById("ufEntryYtChannel")?.value || "").trim() || "https://www.youtube.com/@Blacklistxyx";
+            const entryYtChannel = (document.getElementById("ufEntryYtChannel")?.value || "").trim() || "https://www.youtube.com/@itzkroz";
             const entryYtVideo = (document.getElementById("ufEntryYtVideo")?.value || "").trim();
 
             SITE_CONFIG.unlockFlow = {

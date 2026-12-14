@@ -958,8 +958,8 @@ document.addEventListener("DOMContentLoaded", () => {
             mobileBrandTitle.innerHTML = `${escapeHtml(p)}<span>${escapeHtml(s)}</span>`;
         }
         if (sideYtBtn) {
-            let yt = (SITE_CONFIG.socialLinks && SITE_CONFIG.socialLinks.youtube) || "https://www.youtube.com/@Blacklistxyx";
-            if (yt.includes("YOUR_CHANNEL")) yt = "https://www.youtube.com/@Blacklistxyx";
+            let yt = (SITE_CONFIG.socialLinks && SITE_CONFIG.socialLinks.youtube) || "https://www.youtube.com/@itzkroz";
+            if (yt.includes("YOUR_CHANNEL")) yt = "https://www.youtube.com/@itzkroz";
             sideYtBtn.href = yt;
         }
         if (sideDcBtn && SITE_CONFIG.socialLinks && SITE_CONFIG.socialLinks.discord) {
@@ -4165,8 +4165,8 @@ document.addEventListener("DOMContentLoaded", () => {
 
     task1Btn.addEventListener("click", () => {
         const t = I18N[currentLang] || I18N.en;
-        let ytUrl = (SITE_CONFIG.unlockTasks && SITE_CONFIG.unlockTasks.youtubeChannelUrl) || "https://www.youtube.com/@Blacklistxyx?sub_confirmation=1";
-        if (ytUrl.includes("YOUR_CHANNEL")) ytUrl = "https://www.youtube.com/@Blacklistxyx?sub_confirmation=1";
+        let ytUrl = (SITE_CONFIG.unlockTasks && SITE_CONFIG.unlockTasks.youtubeChannelUrl) || "https://www.youtube.com/@itzkroz?sub_confirmation=1";
+        if (ytUrl.includes("YOUR_CHANNEL")) ytUrl = "https://www.youtube.com/@itzkroz?sub_confirmation=1";
         const t2 = getTask2Info();
         handleTaskClick(
             task1Btn, 

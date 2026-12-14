@@ -88,8 +88,8 @@ async function getUnlockConfigLocal() {
         discordRememberDays: Number(flow.discordRememberDays) || 30,
         entryTasks: {
             enabled: entryCfg.enabled !== false,
-            youtubeChannelUrl: String(ytTasks.youtubeChannelUrl || (cfg.socialLinks && cfg.socialLinks.youtube) || 'https://www.youtube.com/@Blacklistxyx'),
-            youtubeChannelName: String(ytTasks.youtubeChannelName || 'ช่อง Blacklistxyx'),
+            youtubeChannelUrl: String(ytTasks.youtubeChannelUrl || (cfg.socialLinks && cfg.socialLinks.youtube) || 'https://www.youtube.com/@itzkroz'),
+            youtubeChannelName: String(ytTasks.youtubeChannelName || 'ช่อง itzkroz'),
             latestVideoUrl: String(ytTasks.latestVideoUrl || ''),
             waitSeconds: Number(entryCfg.waitSeconds) || 5,
             rememberHours: Number(entryCfg.rememberHours) || 24
@@ -739,11 +739,12 @@ const server = http.createServer(async (req, res) => {
     // API: GET /api/latest-video (Auto-fetch latest YouTube video via RSS)
     // =========================================================================
     if (pathname === '/api/latest-video') {
-        const rawCh = String(parsedUrl.query?.ch || parsedUrl.query?.channel || '@Blacklistxyx').trim();
+        const rawCh = String(parsedUrl.query?.ch || parsedUrl.query?.channel || '@itzkroz').trim();
         const cleanCh = rawCh.replace(/^@/, '').toLowerCase();
         const KNOWN_CHANNELS = {
             ghostsensix: 'UC8laKzbaWUNJMJ6XN_pxiBg',
             ghostsensi: 'UC8laKzbaWUNJMJ6XN_pxiBg',
+            itzkroz: 'UCOAGxYeICyBbSjxJkul3HXA',
             blacklistxyx: 'UCOAGxYeICyBbSjxJkul3HXA',
             blacklist: 'UCOAGxYeICyBbSjxJkul3HXA'
         };
@@ -776,7 +777,7 @@ const server = http.createServer(async (req, res) => {
             } catch (e) {}
         }
         const cfg = await getUnlockConfigLocal();
-        const fallbackUrl = cfg.entryTasks?.latestVideoUrl || `https://www.youtube.com/@${cleanCh || 'Blacklistxyx'}/videos`;
+        const fallbackUrl = cfg.entryTasks?.latestVideoUrl || `https://www.youtube.com/@${cleanCh || 'itzkroz'}/videos`;
         res.writeHead(200, { 'Content-Type': 'application/json; charset=utf-8' });
         res.end(JSON.stringify({ success: true, channel: cleanCh, videoUrl: fallbackUrl }));
         return;

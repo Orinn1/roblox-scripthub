@@ -152,7 +152,7 @@ const state = {
   view: 'scripts',
   scripts: [],
   unlockConfig: { stepsTotal: 4, waitSeconds: 5, monetagMultiTagZone: '', discordRequiredOnce: true, discordRememberDays: 30, discordInviteUrl: '' },
-  entryTasks: { enabled: true, youtubeChannelUrl: 'https://www.youtube.com/@Blacklistxyx', youtubeChannelName: '@Blacklistxyx', latestVideoUrl: '', waitSeconds: 5, rememberHours: 24 },
+  entryTasks: { enabled: true, youtubeChannelUrl: 'https://www.youtube.com/@itzkroz', youtubeChannelName: '@itzkroz', latestVideoUrl: '', waitSeconds: 5, rememberHours: 24 },
   entrySubDone: false,
   entryLikeDone: false,
   entrySubBusy: false,
@@ -594,7 +594,7 @@ function syncModalScrollLock() {
 }
 
 function getYoutubeSubUrl() {
-  const raw = String(state.entryTasks?.youtubeChannelUrl || 'https://www.youtube.com/@Blacklistxyx').trim();
+  const raw = String(state.entryTasks?.youtubeChannelUrl || 'https://www.youtube.com/@itzkroz').trim();
   if (raw.includes('sub_confirmation=')) return raw;
   return raw + (raw.includes('?') ? '&' : '?') + 'sub_confirmation=1';
 }
@@ -608,7 +608,7 @@ function renderEntryGateUI() {
   if (!subRow || !likeRow || !enterBtn) return;
 
   if ($('entrySubName')) {
-    $('entrySubName').textContent = state.entryTasks?.youtubeChannelName || '@Blacklistxyx';
+    $('entrySubName').textContent = state.entryTasks?.youtubeChannelName || '@itzkroz';
   }
   subRow.classList.toggle('done', state.entrySubDone);
   likeRow.classList.toggle('done', state.entryLikeDone);
@@ -630,10 +630,10 @@ function renderEntryGateUI() {
 
 async function resolveLatestVideoForEntry() {
   if (state.resolvedLatestVideoUrl) return state.resolvedLatestVideoUrl;
-  const fallback = String(state.entryTasks?.latestVideoUrl || state.entryTasks?.youtubeChannelUrl || 'https://www.youtube.com/@Blacklistxyx/videos');
+  const fallback = String(state.entryTasks?.latestVideoUrl || state.entryTasks?.youtubeChannelUrl || 'https://www.youtube.com/@itzkroz/videos');
   try {
     const chMatch = String(state.entryTasks?.youtubeChannelUrl || '').match(/@([A-Za-z0-9_.-]+)/);
-    const chParam = chMatch ? `@${chMatch[1]}` : '@Blacklistxyx';
+    const chParam = chMatch ? `@${chMatch[1]}` : '@itzkroz';
     const res = await fetch(`/api/latest-video?ch=${encodeURIComponent(chParam)}`);
     if (res.ok) {
       const data = await res.json();

@@ -30,18 +30,18 @@ const SITE_CONFIG = {
     
     // ลิงก์สำหรับภารกิจปลดล็อค Sub2Unlock
     unlockTasks: {
-        youtubeChannelUrl: "https://www.youtube.com/@Blacklistxyx?sub_confirmation=1",
-        youtubeChannelName: "ช่อง Blacklistxyx",
+        youtubeChannelUrl: "https://www.youtube.com/@itzkroz?sub_confirmation=1",
+        youtubeChannelName: "ช่อง itzkroz",
         affiliateUrl: "https://omg10.com/4/11919655",
         affiliateTitle: "ภารกิจผู้สนับสนุน / Sponsor Link",
-        latestVideoUrl: "https://www.youtube.com/@Blacklistxyx",
+        latestVideoUrl: "https://www.youtube.com/@itzkroz",
         latestVideoTitle: "กดไลค์และคอมเมนต์คลิปแจกสคริปต์ล่าสุด",
         verificationSeconds: 15
     },
 
     // ลิงก์ Social Media ด้านบนเว็บ
     socialLinks: {
-        youtube: "https://www.youtube.com/@Blacklistxyx",
+        youtube: "https://www.youtube.com/@itzkroz",
         discord: "https://discord.gg/6MTUP78KF6",
         tiktok: "https://www.tiktok.com/@YOUR_TIKTOK"
     },
@@ -120,7 +120,7 @@ window.isGlobalDomain = function () {
 if (window.isGlobalDomain()) {
     SITE_CONFIG.siteTagline = "Ultimate Roblox Script Hub - Safe, Updated & Free Keyless Exploits";
     if (SITE_CONFIG.unlockTasks) {
-        SITE_CONFIG.unlockTasks.youtubeChannelName = "Blacklistxyx Channel";
+        SITE_CONFIG.unlockTasks.youtubeChannelName = "itzkroz Channel";
         SITE_CONFIG.unlockTasks.affiliateTitle = "Join Discord Community";
         SITE_CONFIG.unlockTasks.latestVideoTitle = "Like & Comment Latest Showcase Video";
     }
